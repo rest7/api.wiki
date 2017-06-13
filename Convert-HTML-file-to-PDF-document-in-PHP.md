@@ -1,4 +1,4 @@
-Creating screenshot of websites in PHP using free API:
+Printing websites to PDF in PHP using free API:
 
 ```php
 <?php
