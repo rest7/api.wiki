@@ -1,4 +1,4 @@
-Creating screenshot of websites in PHP using free API:
+Converting websites to TXT in PHP using free API:
 
 ```php
 <?php
