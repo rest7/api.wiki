@@ -1,4 +1,4 @@
-Creating screenshot of websites in PHP using free API:
+Converting HTML webpages to PNG in PHP using free API:
 
 ```php
 <?php
