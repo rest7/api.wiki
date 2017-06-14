@@ -1,6 +1,7 @@
 Click links below to see simple code examples in PHP. You don't need to install anything or register anywhere.
 
 [Apply sepia effect to photos in PHP](/rest7/api/wiki/Apply-sepia-effect-to-photos-in-PHP)
+
 [Check if 2 photos are visually the same in PHP](/rest7/api/wiki/Check-if-2-photos-are-visually-the-same-in-PHP)
 [Check if image was upscaled in PHP](/rest7/api/wiki/Check-if-image-was-upscaled-in-PHP)
 [Check if your site visitor is using TOR network in PHP](/rest7/api/wiki/Check-if-your-site-visitor-is-using-TOR-network-in-PHP)
