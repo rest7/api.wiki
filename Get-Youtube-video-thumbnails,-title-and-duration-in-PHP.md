@@ -1,3 +1,4 @@
+You don't need to register or get any kind of API key from Youtube or Google.
 Getting thumbnails, title and duration (in seconds) of a Youtube video in PHP using free API:
 
 ```php
